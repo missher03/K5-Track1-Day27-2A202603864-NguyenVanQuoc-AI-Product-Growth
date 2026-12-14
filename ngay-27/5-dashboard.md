@@ -34,7 +34,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). **Chỉ tô màu 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | L1 · Tỷ lệ kích hoạt nhà xe trong 14 ngày | ≥ 40% (≥ 4/10 nhà xe đợt mới đạt ≥ 100 phút trong 14 ngày) | File đối chiếu danh sách ký từ nền tảng với log CDR tổng đài (`cdr_activation_d30.csv`) và biên bản gọi 9 nhà xe chưa bật | FIX: Chuẩn hoá checklist kỹ thuật trỏ hotline dưới 48 giờ và triển khai hỗ trợ trực tiếp 1-1 cho lô 10 nhà xe kế tiếp (chỉ dùng FIX một lần cho L1). |
+| Ngày 30 | L1 · Kích hoạt nhà xe trong 14 ngày (Partner activation) | ≥ 40% (≥ 4/10 nhà xe đợt mới đạt ≥ 100 phút trong 14 ngày) | File đối chiếu danh sách ký từ nền tảng với log CDR tổng đài (`cdr_activation_d30.csv`) và biên bản gọi 9 nhà xe chưa bật | FIX: Chuẩn hoá checklist kỹ thuật trỏ hotline dưới 48 giờ và triển khai hỗ trợ trực tiếp 1-1 cho lô 10 nhà xe kế tiếp (chỉ dùng FIX một lần cho L1). |
 | Ngày 60 | O3 · Chi phí AI mỗi phút đàm thoại | ≤ 360đ/phút (đưa biên lãi gộp sau chia đạt ≥ 40%) | Bảng đối soát hoá đơn API STT/LLM/TTS + SIP tháng 2 (`ai_billing_d60.xlsx`) chia cho tổng phút CDR tính phí | PIVOT: Đàm phán chuyển cơ chế chia 50% doanh thu gộp sang chia sau chi phí AI hoặc bán gói thuê bao cố định theo tổng đài cho nhà xe. |
 | Ngày 90 | G2 · Tỷ lệ duy trì nhà xe sau 30 ngày | ≥ 85% nhà xe hoạt động tháng 2 duy trì ≥ 100 phút ở tháng 3 | Bảng cohort nhà xe tháng 2–3 xuất từ hệ thống CDR (`partner_cohort_d90.csv`) có xác nhận đối soát của nền tảng | KILL: Dừng kênh phân phối qua nền tảng phần mềm nhà xe này và chuyển toàn bộ nguồn lực kỹ thuật sang phân khúc tổng đài khác. |
 
